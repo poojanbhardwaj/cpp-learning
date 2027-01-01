@@ -284,6 +284,7 @@ Topics contained:
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/poojanbhardwaj/cpp-learning/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/poojanbhardwaj/cpp-learning/tree/master/0300-longest-increasing-subsequence) |
 | [0887-super-egg-drop](https://github.com/poojanbhardwaj/cpp-learning/tree/master/0887-super-egg-drop) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/poojanbhardwaj/cpp-learning/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -626,4 +627,8 @@ Topics contained:
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/poojanbhardwaj/cpp-learning/tree/master/0204-count-primes) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/poojanbhardwaj/cpp-learning/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
